@@ -10,7 +10,7 @@ agentsvc.io fetches a page, drops menus, ads and footers and returns the main co
 | You have | Service | Price |
 |---|---|---|
 | one URL | `web-scrape` | $0.0015 |
-| a list of up to 20 URLs | `web-scrape-batch` (one payment, fetched in parallel) | $0.05 |
+| a list of up to 20 URLs | `web-scrape-batch` (one payment, fetched in parallel) | $0.03 |
 | a site or a section like /docs | `site-crawl` (follows links, up to 20 pages) | $0.005 |
 | a page you need to see | `screenshot` (PNG from a real browser) | $0.009 |
 
