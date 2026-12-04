@@ -5,7 +5,7 @@ description: Check whether an email address really exists before sending outreac
 
 # Verify email addresses
 
-`POST https://agentsvc.io/api/v1/proxy/email-verify` with `{"email": "jane@example.com"}` asks the mail server whether the mailbox exists. No email is sent. $0.002 per address. Results are cached for 6 hours, so a repeated address answers instantly.
+`POST https://agentsvc.io/api/v1/proxy/email-verify` with `{"email": "jane@example.com"}` asks the mail server whether the mailbox exists. No email is sent. $0.005 per address. Results are cached for 6 hours, so a repeated address answers instantly.
 
 ## What `data.status` means
 
@@ -41,6 +41,6 @@ Without a token the endpoint answers 402 and any x402 client pays it in USDC (Ba
 
 ## Rules
 
-Tell the user the total before checking a long list (addresses x $0.002). Remove duplicates first. Never ask for a private key in the chat.
+Tell the user the total before checking a long list (addresses x $0.005). Remove duplicates first. Never ask for a private key in the chat.
 
 Guide: https://agentsvc.io/guides/verify-email

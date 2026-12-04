@@ -10,7 +10,7 @@ Two services, both on agentsvc.io:
 | Need | Service | Price |
 |---|---|---|
 | a fast go / no-go for up to 5 tokens, for bots that check every token in a loop | `token-precheck` | $0.004 |
-| a full report for one token with grade A to F and every finding | `token-security` | $0.009 |
+| a full report for one token with grade A to F and every finding | `token-security` | $0.005 |
 
 ## Input
 

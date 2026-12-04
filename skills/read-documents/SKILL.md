@@ -8,6 +8,7 @@ description: Get the text out of documents your agent cannot read itself, PDFs, 
 | You have | Service | Price |
 |---|---|---|
 | a PDF with a text layer | `pdf-extract`: full text and text per page | $0.0055 |
+| tables in a PDF or web page | `table-extract`: header and rows, or CSV / Markdown | $0.008 |
 | an image or a scan | `ocr`: text and confidence (80+ is reliable) | $0.009 |
 | DOCX, ODT, EPUB, RTF, HTML, LaTeX | `doc-parse`: clean Markdown with title, author, date | $0.009 |
 | an invoice (PDF, photo or e-invoice XML) | `invoice-extract`: JSON fields and line items | $0.02 |

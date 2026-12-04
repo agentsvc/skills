@@ -5,7 +5,7 @@ description: Transcribe audio to text (speech to text) with timestamps, in about
 
 # Transcribe audio
 
-`POST https://agentsvc.io/api/v1/proxy/audio-transcribe` turns a recording into text with timestamps. Whisper runs on agentsvc.io's own server, the audio is deleted after the call. $0.01 per call of up to 10 minutes.
+`POST https://agentsvc.io/api/v1/proxy/audio-transcribe` turns a recording into text with timestamps. Whisper runs on agentsvc.io's own server, the audio is deleted after the call. $0.015 per call of up to 10 minutes.
 
 ## Input
 
