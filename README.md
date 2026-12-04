@@ -1,6 +1,6 @@
 # agentsvc.io skills
 
-Agent skills for [agentsvc.io](https://agentsvc.io): 132 small paid APIs your agent can call without an account. Each skill tells the agent when to use a service, what to send, what comes back and how to pay.
+Agent skills for [agentsvc.io](https://agentsvc.io): 133 small paid APIs your agent can call without an account. Each skill tells the agent when to use a service, what to send, what comes back and how to pay.
 
 | Skill | What it does | Price |
 |---|---|---|
