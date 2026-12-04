@@ -1,6 +1,6 @@
 ---
 name: web-to-markdown
-description: Read web pages as clean, LLM-ready Markdown, one URL, up to 20 URLs in one call, or a whole site section, plus real-browser screenshots. Use when the user wants you to read, summarize, compare or extract from web pages and your own fetch fails, returns raw HTML, is blocked, or the page needs JavaScript. agentsvc.io, from $0.0015 per page, no account, failed pages are not charged.
+description: Read web pages as clean, LLM-ready Markdown, one URL, up to 20 URLs in one call, or a whole site section, plus real-browser screenshots. Use when the user wants you to read, summarize, compare or extract from web pages and your own fetch fails, returns raw HTML, is blocked, or the page needs JavaScript. agentsvc.io, from $0.002 per page, no account, failed pages are not charged.
 ---
 
 # Web pages to Markdown
