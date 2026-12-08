@@ -30,8 +30,9 @@ curl -s -X POST https://agentsvc.io/api/v1/try/<slug> -H "Content-Type: applicat
 **Credit token** (simplest for scripts and coding agents). The owner buys one at https://agentsvc.io/credits ($5 to $100 in USDC on Base, +10% bonus credit) and gives it to you as an environment variable:
 
 ```sh
+printf 'Authorization: Bearer %s\n' "$AGENTSVC_TOKEN" | \
 curl -s -X POST https://agentsvc.io/api/v1/proxy/<slug> \
-  -H "Authorization: Bearer $AGENTSVC_TOKEN" -H "Content-Type: application/json" \
+  -H @- -H "Content-Type: application/json" \
   -d '<json body>'
 ```
 
