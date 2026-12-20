@@ -1,6 +1,6 @@
 ---
 name: transcribe-audio
-description: Transcribe audio to text (speech to text) with timestamps, in about 100 languages with automatic language detection. Use when the user gives you a voice note, meeting recording, podcast, interview or call recording (mp3, m4a, wav, ogg, webm, flac, mp4) and wants the text, a summary, quotes or subtitles. Runs Whisper on agentsvc.io, $0.01 per file of up to 10 minutes, no account, failed calls are not charged.
+description: Transcribe audio to text (speech to text) with timestamps, in about 100 languages with automatic language detection. Use when the user gives you a voice note, meeting recording, podcast, interview or call recording (mp3, m4a, wav, ogg, webm, flac, mp4) and wants the text, a summary, quotes or subtitles. Runs Whisper on agentsvc.io, $0.015 per file of up to 10 minutes, no account, failed calls are not charged.
 ---
 
 # Transcribe audio

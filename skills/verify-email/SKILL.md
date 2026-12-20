@@ -1,6 +1,6 @@
 ---
 name: verify-email
-description: Check whether an email address really exists before sending outreach, importing a lead list or accepting a sign-up. Asks the receiving mail server (SMTP check, no email is sent) on top of syntax, MX, disposable and role-address checks, and returns deliverable, undeliverable, catch_all, risky or unknown. agentsvc.io, $0.002 per address, no account.
+description: Check whether an email address really exists before sending outreach, importing a lead list or accepting a sign-up. Asks the receiving mail server (SMTP check, no email is sent) on top of syntax, MX, disposable and role-address checks, and returns deliverable, undeliverable, catch_all, risky or unknown. agentsvc.io, $0.005 per address or $0.15 for a list of up to 50, no account.
 ---
 
 # Verify email addresses
@@ -19,6 +19,12 @@ Also returned: `is_disposable`, `is_role_address` (info@, support@), `is_free_pr
 
 Only need syntax, MX and disposable checks without asking the mail server? `email-validate` does that with the same body.
 
+## A whole list in one call
+
+`POST https://agentsvc.io/api/v1/proxy/email-verify-batch` with `{"emails": ["a@example.com", "b@example.org"]}` checks up to 50 addresses in one paid call. Duplicates are removed. You get a status per address, a summary, `send_to` (safe to mail) and `retry` (server did not answer, try again later). Charged only if at least one address got a result.
+
+Which one to use: up to 30 addresses `email-verify` is cheaper or equal, from 31 addresses use `email-verify-batch`. Split longer lists into blocks of 50 and check the rest (30 or fewer) one by one.
+
 ## Try it free
 
 ```sh
@@ -27,7 +33,7 @@ curl -s -X POST https://agentsvc.io/api/v1/try/email-verify -H "Content-Type: ap
 
 ## Call it
 
-With a credit token (bought at https://agentsvc.io/credits for $5 or more in USDC on Base, kept in `AGENTSVC_TOKEN`). A list, one address per line:
+With a credit token (bought at https://agentsvc.io/credits for $5 or more in USDC on Base, kept in `AGENTSVC_TOKEN`). A list of up to 30 addresses, one per line (for longer lists use the batch call):
 
 ```sh
 while read email; do
@@ -37,10 +43,22 @@ while read email; do
 done < leads.txt
 ```
 
+A long list in blocks of 50:
+
+```sh
+split -l 50 leads.txt block_
+for f in block_*; do
+  jq -Rn '{emails: [inputs | select(length > 0)]}' "$f" |
+    curl -s -X POST https://agentsvc.io/api/v1/proxy/email-verify-batch \
+      -H "Authorization: Bearer $AGENTSVC_TOKEN" -H "Content-Type: application/json" -d @- |
+    jq -r '.data.results[]? | [.email, .status] | @tsv'
+done
+```
+
 Without a token the endpoint answers 402 and any x402 client pays it in USDC (Base, Solana, Polygon or Arbitrum): https://agentsvc.io/docs#quickstart. With the Zero CLI: `zero fetch https://agentsvc.io/api/v1/proxy/email-verify -d '{"email":"…"}'`
 
 ## Rules
 
-Tell the user the total before checking a long list (addresses x $0.005). Remove duplicates first. Never ask for a private key in the chat.
+Tell the user the total before checking a long list: full blocks of 50 with `email-verify-batch`, the rest one by one with `email-verify`. Remove duplicates first. Never ask for a private key in the chat.
 
 Guide: https://agentsvc.io/guides/verify-email

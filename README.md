@@ -1,15 +1,15 @@
 # agentsvc.io skills
 
-Agent skills for [agentsvc.io](https://agentsvc.io): 133 small paid APIs your agent can call without an account. Each skill tells the agent when to use a service, what to send, what comes back and how to pay.
+Agent skills for [agentsvc.io](https://agentsvc.io): 142 small paid APIs your agent can call without an account. Each skill tells the agent when to use a service, what to send, what comes back and how to pay.
 
 | Skill | What it does | Price |
 |---|---|---|
 | [transcribe-audio](skills/transcribe-audio/SKILL.md) | Speech to text with timestamps, about 100 languages | $0.015 per file up to 10 min |
-| [web-to-markdown](skills/web-to-markdown/SKILL.md) | One page, 20 pages or a site section as clean Markdown, plus screenshots | from $0.002 |
-| [verify-email](skills/verify-email/SKILL.md) | Does the mailbox exist? SMTP check, no email sent | $0.005 |
+| [web-to-markdown](skills/web-to-markdown/SKILL.md) | One page, 20 pages or a site section as clean Markdown, plus screenshots | from $0.0015 |
+| [verify-email](skills/verify-email/SKILL.md) | Does the mailbox exist? SMTP check, no email sent; one address or a list of up to 50 in one call | $0.005 |
 | [token-safety-check](skills/token-safety-check/SKILL.md) | Honeypot and rug check before a swap, grade A to F, EVM and Solana | from $0.004 |
 | [read-documents](skills/read-documents/SKILL.md) | PDF text, tables, OCR, Word and EPUB to Markdown, invoices to JSON | from $0.0055 |
-| [agentsvc](skills/agentsvc/SKILL.md) | Search the full catalog and call any service | from $0.002 |
+| [agentsvc](skills/agentsvc/SKILL.md) | Search the full catalog and call any service | from $0.0015 |
 
 Failed calls are never charged. Every service has a free trial with its example input.
 
