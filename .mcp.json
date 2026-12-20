@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentsvc": {
+      "type": "streamable-http",
+      "url": "https://agentsvc.io/mcp/credit"
+    }
+  }
+}

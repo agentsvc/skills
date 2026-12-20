@@ -31,6 +31,8 @@ Claude Code as a plugin:
 
 Or copy a `skills/<name>` folder into your agent's skills directory.
 
+The repository is also an [Open Plugins](https://open-plugins.com) package (`.plugin/plugin.json`): it bundles the skills with the remote MCP server `https://agentsvc.io/mcp/credit` (`.mcp.json`, sign-in with OAuth, $0.10 start credit by email).
+
 ## Paying
 
 No sign-up. Three ways, all per successful call:
