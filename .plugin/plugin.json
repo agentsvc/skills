@@ -2,7 +2,7 @@
   "$schema": "https://open-plugins.com/schemas/1.0.0/plugin.schema.json",
   "name": "agentsvc",
   "version": "1.1.0",
-  "description": "142 pay-per-call APIs for AI agents from agentsvc.io: web search, web pages to Markdown, news search, email verification, speech to text, OCR and PDF extraction, token safety checks and more. Seven skills plus the remote MCP server. No account needed, from $0.0015 per call, failed calls are not charged.",
+  "description": "145 pay-per-call APIs for AI agents from agentsvc.io: web search, web pages to Markdown, news search, email verification, speech to text, OCR and PDF extraction, token safety checks and more. Seven skills plus the remote MCP server. No account needed, from $0.0015 per call, failed calls are not charged.",
   "author": {
     "name": "agentsvc.io",
     "url": "https://agentsvc.io"

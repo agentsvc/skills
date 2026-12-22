@@ -1,6 +1,6 @@
 {
   "name": "agentsvc",
-  "description": "Skills for 142 pay-per-call APIs from agentsvc.io: speech to text, web pages to Markdown, email verification, CRM list cleaning, token safety checks, document and invoice extraction, and a catalog of everything else. No account, pay per successful call with a credit token, an x402 wallet or the Zero CLI.",
+  "description": "Skills for 145 pay-per-call APIs from agentsvc.io: speech to text, web pages to Markdown, email verification, CRM list cleaning, token safety checks, document and invoice extraction, and a catalog of everything else. No account, pay per successful call with a credit token, an x402 wallet or the Zero CLI.",
   "owner": {
     "name": "agentsvc.io",
     "email": "agents@agentsvc.io",
@@ -10,7 +10,7 @@
     {
       "name": "agentsvc",
       "displayName": "agentsvc.io",
-      "description": "Seven skills for paid APIs your agent can call without an account: transcribe-audio, web-to-markdown, verify-email, clean-crm-list, token-safety-check, read-documents, and agentsvc for the full catalog of 142 services. From $0.0015 per call, failed calls are not charged.",
+      "description": "Seven skills for paid APIs your agent can call without an account: transcribe-audio, web-to-markdown, verify-email, clean-crm-list, token-safety-check, read-documents, and agentsvc for the full catalog of 145 services. From $0.0015 per call, failed calls are not charged.",
       "source": "./skills",
       "skills": ["./"],
       "author": { "name": "agentsvc.io", "url": "https://agentsvc.io" },
