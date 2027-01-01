@@ -25,6 +25,10 @@ Only need syntax, MX and disposable checks without asking the mail server? `emai
 
 Which one to use: up to 30 addresses `email-verify` is cheaper or equal, from 31 addresses use `email-verify-batch`. Split longer lists into blocks of 50 and check the rest (30 or fewer) one by one.
 
+No address yet? `POST https://agentsvc.io/api/v1/proxy/email-finder` with `{"domain": "example.com"}` reads the website of a business, returns its contact address and verifies it in the same call. $0.008, not charged when none is found. Addresses of individual people are left out.
+
+Moving over from Hunter or a similar verifier: send `"format": "hunter"` with `email-verify` to get the usual fields (`status` valid, invalid, accept_all, webmail, disposable or unknown).
+
 ## Try it free
 
 ```sh
